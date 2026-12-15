@@ -1,0 +1,12 @@
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.ipynb_checkpoints/
+.DS_Store
+._*
+__MACOSX/
+.python_history
+.bash_history
+.zsh_history
+*.swp
